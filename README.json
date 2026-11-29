@@ -110,7 +110,7 @@
             "open_issues": 59,
             "owner": "bregman-arie",
             "repo": "devops-exercises",
-            "stars": 86981,
+            "stars": 87009,
             "topics": [
               "ansible",
               "aws",
@@ -157,7 +157,7 @@
             "open_issues": 8,
             "owner": "vostride",
             "repo": "agent-qa",
-            "stars": 827,
+            "stars": 828,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -235,7 +235,7 @@
                 "open_issues": 6,
                 "owner": "ASCIT31",
                 "repo": "Dark-Moon",
-                "stars": 1319,
+                "stars": 1322,
                 "topics": [
                   "active-directory",
                   "ai-penetration-testing",
@@ -280,11 +280,11 @@
                 "id": 52729242,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T16:59:12Z",
-                "open_issues": 1055,
+                "last_commit": "2026-11-29T04:38:42Z",
+                "open_issues": 1043,
                 "owner": "keepassxreboot",
                 "repo": "keepassxc",
-                "stars": 30256,
+                "stars": 30275,
                 "topics": [
                   "cross-platform",
                   "hacktoberfest",
@@ -325,7 +325,7 @@
             "id": 110509662,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:10:34Z",
+            "last_commit": "2026-11-29T06:02:07Z",
             "open_issues": 1,
             "owner": "toedter",
             "repo": "hal-explorer",
@@ -448,7 +448,7 @@
                 "open_issues": 28,
                 "owner": "docker",
                 "repo": "docker-bench-security",
-                "stars": 9716,
+                "stars": 9717,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:26.281Z"
@@ -509,8 +509,8 @@
             "id": 96926243,
             "language": "C",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-28T19:06:50Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T05:01:15Z",
+            "open_issues": 0,
             "owner": "okbob",
             "repo": "pspg",
             "stars": 2745,
@@ -771,10 +771,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T14:54:37Z",
-                "open_issues": 1357,
+                "open_issues": 1359,
                 "owner": "typst",
                 "repo": "typst",
-                "stars": 57508,
+                "stars": 57533,
                 "topics": [
                   "compiler",
                   "markup",
@@ -1005,7 +1005,7 @@
             "open_issues": 43,
             "owner": "adam-maj",
             "repo": "tiny-gpu",
-            "stars": 13817,
+            "stars": 13855,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:26.281Z"
@@ -1026,7 +1026,7 @@
             "open_issues": 67,
             "owner": "hmemcpy",
             "repo": "milewski-ctfp-pdf",
-            "stars": 11718,
+            "stars": 11722,
             "topics": [
               "category-theory",
               "cpp",
@@ -1099,7 +1099,7 @@
                 "open_issues": 67,
                 "owner": "hmemcpy",
                 "repo": "milewski-ctfp-pdf",
-                "stars": 11718,
+                "stars": 11722,
                 "topics": [
                   "category-theory",
                   "cpp",
@@ -1199,7 +1199,7 @@
                 "open_issues": 103,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 544393,
+                "stars": 544948,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1226,7 +1226,7 @@
                 "open_issues": 995,
                 "owner": "sdmg15",
                 "repo": "Best-websites-a-programmer-should-visit",
-                "stars": 76114,
+                "stars": 76116,
                 "topics": [
                   "books",
                   "cs",
@@ -1254,7 +1254,7 @@
                 "open_issues": 995,
                 "owner": "sdmg15",
                 "repo": "Best-websites-a-programmer-should-visit",
-                "stars": 76114,
+                "stars": 76116,
                 "topics": [
                   "books",
                   "cs",
@@ -1282,7 +1282,7 @@
                 "open_issues": 5,
                 "owner": "bradtraversy",
                 "repo": "design-resources-for-developers",
-                "stars": 67485,
+                "stars": 67501,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:26.281Z"
@@ -1303,7 +1303,7 @@
                 "open_issues": 5,
                 "owner": "bradtraversy",
                 "repo": "design-resources-for-developers",
-                "stars": 67485,
+                "stars": 67501,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:26.281Z"
@@ -1324,7 +1324,7 @@
                 "open_issues": 33,
                 "owner": "markodenic",
                 "repo": "web-development-resources",
-                "stars": 8101,
+                "stars": 8102,
                 "topics": [
                   "chrome-extensions",
                   "color-palettes",
@@ -1355,7 +1355,7 @@
                 "open_issues": 36,
                 "owner": "lauragift21",
                 "repo": "awesome-learning-resources",
-                "stars": 5789,
+                "stars": 5790,
                 "topics": [
                   "ai",
                   "awesome-list",
@@ -1384,8 +1384,8 @@
                 "id": 310518463,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-23T11:49:01Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-29T11:17:15Z",
+                "open_issues": 2,
                 "owner": "iamismile",
                 "repo": "web-dev-resources",
                 "stars": 792,
@@ -1415,7 +1415,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2024-08-10T15:40:25Z",
-                "open_issues": 24,
+                "open_issues": 25,
                 "owner": "milanaryal",
                 "repo": "web-development-resources",
                 "stars": 221,
@@ -1456,7 +1456,7 @@
                 "open_issues": 5,
                 "owner": "digininja",
                 "repo": "DVWA",
-                "stars": 14104,
+                "stars": 14106,
                 "topics": [
                   "dvwa",
                   "hacking",
@@ -1533,7 +1533,7 @@
                 "open_issues": 25,
                 "owner": "thedaviddias",
                 "repo": "Front-End-Checklist",
-                "stars": 74851,
+                "stars": 74874,
                 "topics": [
                   "ai-agent",
                   "ai-agents",
@@ -1570,7 +1570,7 @@
                 "open_issues": 143,
                 "owner": "dypsilon",
                 "repo": "frontend-dev-bookmarks",
-                "stars": 47931,
+                "stars": 47938,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1596,7 +1596,7 @@
                 "open_issues": 1,
                 "owner": "AllThingsSmitty",
                 "repo": "css-protips",
-                "stars": 30308,
+                "stars": 30309,
                 "topics": [
                   "accessibility",
                   "awesome-list",
@@ -1629,7 +1629,7 @@
                 "open_issues": 22,
                 "owner": "moklick",
                 "repo": "frontend-stuff",
-                "stars": 8948,
+                "stars": 8947,
                 "topics": [
                   "frontend",
                   "javascript"
@@ -1657,10 +1657,10 @@
                 "language": "Markdown",
                 "license": "MIT",
                 "last_commit": "2026-11-28T02:45:02Z",
-                "open_issues": 1,
+                "open_issues": 3,
                 "owner": "ellisonleao",
                 "repo": "magictools",
-                "stars": 17893,
+                "stars": 17902,
                 "topics": [
                   "art",
                   "awesome",
@@ -1698,7 +1698,7 @@
                 "open_issues": 51,
                 "owner": "Kavex",
                 "repo": "GameDev-Resources",
-                "stars": 7226,
+                "stars": 7231,
                 "topics": [
                   "2d",
                   "2d-framework",
@@ -1747,7 +1747,7 @@
                 "open_issues": 0,
                 "owner": "awesome-selfhosted",
                 "repo": "awesome-selfhosted",
-                "stars": 341382,
+                "stars": 341696,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1784,7 +1784,7 @@
                 "open_issues": 29,
                 "owner": "JanVanRyswyck",
                 "repo": "awesome-talks",
-                "stars": 6214,
+                "stars": 6215,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:26.281Z"
@@ -1801,8 +1801,8 @@
                 "id": 91165678,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:30:42Z",
-                "open_issues": 16,
+                "last_commit": "2026-11-29T17:40:57Z",
+                "open_issues": 13,
                 "owner": "scraly",
                 "repo": "developers-conferences-agenda",
                 "stars": 2009,
@@ -1841,7 +1841,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2024-11-21T14:45:11Z",
-                "open_issues": 50,
+                "open_issues": 51,
                 "owner": "visenger",
                 "repo": "awesome-mlops",
                 "stars": 14311,
@@ -1881,10 +1881,10 @@
                     "language": null,
                     "license": "WTFPL",
                     "last_commit": "2026-10-30T20:46:41Z",
-                    "open_issues": 93,
+                    "open_issues": 94,
                     "owner": "ziadoz",
                     "repo": "awesome-php",
-                    "stars": 32816,
+                    "stars": 32818,
                     "topics": [
                       "awesome",
                       "awesome-lists",
@@ -1970,7 +1970,7 @@
                     "open_issues": 170,
                     "owner": "airbnb",
                     "repo": "javascript",
-                    "stars": 148020,
+                    "stars": 148022,
                     "topics": [
                       "arrow-functions",
                       "es2015",
@@ -2024,10 +2024,10 @@
                     "language": null,
                     "license": "CC0-1.0",
                     "last_commit": "2026-06-19T12:25:07Z",
-                    "open_issues": 185,
+                    "open_issues": 188,
                     "owner": "burningtree",
                     "repo": "awesome-json",
-                    "stars": 1581,
+                    "stars": 1582,
                     "topics": [
                       "awesome-list",
                       "json"
@@ -2051,7 +2051,7 @@
                     "open_issues": 0,
                     "owner": "petk",
                     "repo": "awesome-jquery",
-                    "stars": 981,
+                    "stars": 982,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -2133,7 +2133,7 @@
                     "open_issues": 120,
                     "owner": "vuejs",
                     "repo": "awesome-vue",
-                    "stars": 73456,
+                    "stars": 73453,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:38:26.281Z"
@@ -2158,7 +2158,7 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2026-10-18T02:10:01Z",
-                    "open_issues": 12,
+                    "open_issues": 13,
                     "owner": "lirantal",
                     "repo": "awesome-nodejs-security",
                     "stars": 3066,
@@ -2201,7 +2201,7 @@
                     "open_issues": 47,
                     "owner": "Solido",
                     "repo": "awesome-flutter",
-                    "stars": 62062,
+                    "stars": 62070,
                     "topics": [
                       "android",
                       "awesome",
@@ -2253,7 +2253,7 @@
                 "open_issues": 10,
                 "owner": "lk-geimfari",
                 "repo": "awesomo",
-                "stars": 9984,
+                "stars": 9983,
                 "topics": [
                   "awesome",
                   "clojure",
@@ -2300,7 +2300,7 @@
                 "open_issues": 26,
                 "owner": "DovAmir",
                 "repo": "awesome-design-patterns",
-                "stars": 49929,
+                "stars": 49947,
                 "topics": [
                   "architecture",
                   "awesome",
@@ -2365,10 +2365,10 @@
                 "language": "Markdown",
                 "license": null,
                 "last_commit": "2026-11-19T05:32:02Z",
-                "open_issues": 647,
+                "open_issues": 649,
                 "owner": "codecrafters-io",
                 "repo": "build-your-own-x",
-                "stars": 566192,
+                "stars": 566403,
                 "topics": [
                   "awesome-list",
                   "free",
@@ -2396,7 +2396,7 @@
                 "open_issues": 647,
                 "owner": "donnemartin",
                 "repo": "system-design-primer",
-                "stars": 379609,
+                "stars": 379739,
                 "topics": [
                   "design",
                   "design-patterns",
@@ -2431,7 +2431,7 @@
                 "open_issues": 647,
                 "owner": "donnemartin",
                 "repo": "system-design-primer",
-                "stars": 379609,
+                "stars": 379739,
                 "topics": [
                   "design",
                   "design-patterns",
@@ -2463,10 +2463,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-23T06:41:02Z",
-                "open_issues": 215,
+                "open_issues": 216,
                 "owner": "practical-tutorials",
                 "repo": "project-based-learning",
-                "stars": 290638,
+                "stars": 290695,
                 "topics": [
                   "beginner-project",
                   "cpp",
@@ -2496,7 +2496,7 @@
                 "open_issues": 30,
                 "owner": "mtdvio",
                 "repo": "every-programmer-should-know",
-                "stars": 100703,
+                "stars": 100701,
                 "topics": [
                   "cc-by",
                   "collection",
@@ -2523,7 +2523,7 @@
                 "open_issues": 603,
                 "owner": "florinpop17",
                 "repo": "app-ideas",
-                "stars": 98772,
+                "stars": 98794,
                 "topics": [
                   "applications",
                   "coding",
@@ -2589,7 +2589,7 @@
                 "open_issues": 0,
                 "owner": "Kristories",
                 "repo": "awesome-guidelines",
-                "stars": 11293,
+                "stars": 11296,
                 "topics": [
                   "awesome",
                   "awesome-guidelines",
@@ -2623,11 +2623,11 @@
                 "id": 54346799,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T19:07:13Z",
-                "open_issues": 3045,
+                "last_commit": "2026-11-29T20:48:02Z",
+                "open_issues": 3033,
                 "owner": "public-apis",
                 "repo": "public-apis",
-                "stars": 501902,
+                "stars": 502090,
                 "topics": [
                   "api",
                   "apis",
@@ -2687,10 +2687,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:47:20Z",
-                "open_issues": 9,
+                "open_issues": 11,
                 "owner": "nilbuild",
                 "repo": "developer-roadmap",
-                "stars": 372958,
+                "stars": 373034,
                 "topics": [
                   "angular-roadmap",
                   "backend-roadmap",
@@ -2730,7 +2730,7 @@
                 "open_issues": 16,
                 "owner": "github",
                 "repo": "gitignore",
-                "stars": 176476,
+                "stars": 176489,
                 "topics": [
                   "git",
                   "gitignore"
@@ -2754,7 +2754,7 @@
                 "open_issues": 256,
                 "owner": "jlevy",
                 "repo": "the-art-of-command-line",
-                "stars": 162847,
+                "stars": 162856,
                 "topics": [
                   "bash",
                   "documentation",
@@ -2782,7 +2782,7 @@
                 "open_issues": 14,
                 "owner": "h5bp",
                 "repo": "html5-boilerplate",
-                "stars": 57704,
+                "stars": 57707,
                 "topics": [
                   "best-practices",
                   "css",
@@ -2836,10 +2836,10 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-27T01:01:33Z",
-                "open_issues": 125,
+                "open_issues": 135,
                 "owner": "EbookFoundation",
                 "repo": "free-programming-books",
-                "stars": 402403,
+                "stars": 402473,
                 "topics": [
                   "books",
                   "education",
@@ -2863,10 +2863,10 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-27T01:01:33Z",
-                "open_issues": 125,
+                "open_issues": 135,
                 "owner": "EbookFoundation",
                 "repo": "free-programming-books",
-                "stars": 402403,
+                "stars": 402473,
                 "topics": [
                   "books",
                   "education",
@@ -2893,7 +2893,7 @@
                 "open_issues": 4,
                 "owner": "papers-we-love",
                 "repo": "papers-we-love",
-                "stars": 111938,
+                "stars": 111966,
                 "topics": [
                   "awesome",
                   "computer-science",
@@ -2992,7 +2992,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:33:47.561Z",
+    "last_updated": "2026-11-29T22:49:35.964Z",
     "original_repository_info": {
       "archived": false,
       "description": "Une liste organisée de ressources gratuites pour la programmation, le web et le design. Régulièrement mise à jour",
